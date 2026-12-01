@@ -10150,7 +10150,7 @@
       "precio": 39000,
       "categoria": "Skincare",
       "subcategoria": "Cremas e hidratantes",
-      "imagen": null,
+      "imagen": "img/skincare/ROM.ND10.avif",
       "agotado": false,
       "marca": "Rom&nd",
       "descripcion": "Tinta de labios 3 en 1 con brillo de caramelo como un gloss, color intenso como un labial y la duración de una tinta. Tono Cherry Bomb: rojo cereza intenso y profundo."
@@ -14351,7 +14351,7 @@
       "precio": 10000,
       "categoria": "Skincare",
       "subcategoria": "Mascarillas",
-      "imagen": null,
+      "imagen": "img/skincare/FARM-01.webp",
       "agotado": false,
       "marca": "Otras",
       "descripcion": "Mascarilla en tela que hidrata y calma el enrojecimiento. Ingredientes claves: Extracto de acerola, hialuronato de sodio, glicirricinato dipotásico, glicerina.",
@@ -24816,7 +24816,7 @@
       "categoria": "Importados",
       "subcategoria": "Maquillaje",
       "marca": "Rare Beauty",
-      "imagen": null,
+      "imagen": "img/importados/RARE01.avif",
       "agotado": false,
       "nuevo": true
     },
