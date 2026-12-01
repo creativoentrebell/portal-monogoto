@@ -19644,7 +19644,7 @@
       "subcategoria": "Mascarillas",
       "marca": "Medicube",
       "descripcion": "Par de parches de hidrogel rosados para el contorno de ojos que ayudan a reducir la apariencia de hinchazón, ojeras, resequedad y líneas finas. Se dejan 15 a 20 minutos; refrigerarlos antes da un efecto más refrescante. Ingredientes claves: PDRN de salmón, colágeno, NAD, niacinamida, ácido hialurónico.",
-      "imagen": null,
+      "imagen": "img/skincare/MEDICUBE151.webp",
       "agotado": false,
       "etiquetas": [
         "Ojeras y contorno",
@@ -20152,7 +20152,7 @@
       "subcategoria": "Serums y ampollas",
       "marca": "SKIN1004",
       "descripcion": "Ampolla hidratante de textura acuosa y rápida absorción, pensada como primer paso de la rutina (paso 0) para preparar la piel. Hidrata y calma. Ingredientes claves: Extracto de centella asiática, 5 tipos de ácido hialurónico, savia de abedul, extracto de hiedra.",
-      "imagen": null,
+      "imagen": "img/skincare/SKIN1004-9.webp",
       "agotado": true,
       "etiquetas": [
         "Hidratación",
@@ -25056,7 +25056,7 @@
       "categoria": "Skincare",
       "subcategoria": "Cremas e hidratantes",
       "marca": "Medicube",
-      "imagen": null,
+      "imagen": "img/skincare/MEDICUBE139.webp",
       "agotado": false,
       "nuevo": true
     },
@@ -25068,7 +25068,7 @@
       "categoria": "Skincare",
       "subcategoria": "Cremas e hidratantes",
       "marca": "Medicube",
-      "imagen": null,
+      "imagen": "img/skincare/MEDICUBE138.jpg",
       "agotado": false,
       "nuevo": true
     },
@@ -25080,7 +25080,7 @@
       "categoria": "Skincare",
       "subcategoria": "Cremas e hidratantes",
       "marca": "Medicube",
-      "imagen": null,
+      "imagen": "img/skincare/MEDICUBE160.webp",
       "agotado": false,
       "nuevo": true
     },
@@ -25116,7 +25116,7 @@
       "categoria": "Skincare",
       "subcategoria": "Tónicos y esencias",
       "marca": "Medicube",
-      "imagen": null,
+      "imagen": "img/skincare/MEDICUBE108.webp",
       "agotado": false,
       "nuevo": true
     },
@@ -25200,7 +25200,7 @@
       "categoria": "Skincare",
       "subcategoria": "Serums y ampollas",
       "marca": "Medicube",
-      "imagen": null,
+      "imagen": "img/skincare/MEDICUBE146.webp",
       "agotado": false,
       "nuevo": true
     },
@@ -25212,7 +25212,7 @@
       "categoria": "Skincare",
       "subcategoria": "Serums y ampollas",
       "marca": "Centellian 24",
-      "imagen": null,
+      "imagen": "img/skincare/CENTELLIAN24-07.webp",
       "agotado": false,
       "nuevo": true
     },
@@ -25224,7 +25224,7 @@
       "categoria": "Skincare",
       "subcategoria": "Tónicos y esencias",
       "marca": "Anua",
-      "imagen": null,
+      "imagen": "img/skincare/ANUA40.png",
       "agotado": false,
       "nuevo": true
     }
