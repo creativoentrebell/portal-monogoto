@@ -2632,7 +2632,7 @@
       "precio": 34000,
       "categoria": "Línea Make Up",
       "subcategoria": "Iluminadores y contorno",
-      "imagen": null,
+      "imagen": "img/makeup/14477.jpg",
       "agotado": false,
       "marca": "Atenea"
     },
@@ -5454,7 +5454,7 @@
       "precio": 28000,
       "categoria": "Línea Make Up",
       "subcategoria": "Polvos y rubores",
-      "imagen": null,
+      "imagen": "img/makeup/MYK-6205-3.png",
       "agotado": false,
       "marca": "Bloomshell",
       "blackGoto": "2x1"
@@ -5477,7 +5477,7 @@
       "precio": 28000,
       "categoria": "Línea Make Up",
       "subcategoria": "Polvos y rubores",
-      "imagen": null,
+      "imagen": "img/makeup/MYK-6205-1.png",
       "agotado": false,
       "marca": "MYK",
       "blackGoto": "2x1"
@@ -5549,7 +5549,7 @@
       "precio": 22000,
       "categoria": "Línea Make Up",
       "subcategoria": "Iluminadores y contorno",
-      "imagen": null,
+      "imagen": "img/makeup/MYK-6170.webp",
       "agotado": false,
       "marca": "MYK"
     },
@@ -5998,7 +5998,7 @@
       "precio": 18000,
       "categoria": "Línea Make Up",
       "subcategoria": "Polvos y rubores",
-      "imagen": null,
+      "imagen": "img/makeup/MYK-6203-2.png",
       "agotado": false,
       "marca": "MYK",
       "blackGoto": "2x1"
@@ -6010,7 +6010,7 @@
       "precio": 18000,
       "categoria": "Línea Make Up",
       "subcategoria": "Polvos y rubores",
-      "imagen": null,
+      "imagen": "img/makeup/MYK-6203-1.png",
       "agotado": false,
       "marca": "MYK",
       "blackGoto": "2x1"
@@ -6113,7 +6113,7 @@
       "precio": 34000,
       "categoria": "Línea Make Up",
       "subcategoria": "Polvos y rubores",
-      "imagen": null,
+      "imagen": "img/makeup/14482.webp",
       "agotado": false,
       "marca": "Atenea"
     },
@@ -6299,7 +6299,7 @@
       "precio": 32000,
       "categoria": "Línea Make Up",
       "subcategoria": "Polvos y rubores",
-      "imagen": null,
+      "imagen": "img/makeup/11816.jpg",
       "agotado": false,
       "marca": "Bloomshell"
     },
@@ -21981,7 +21981,7 @@
       "categoria": "Importados",
       "subcategoria": "Corporal e higiene",
       "marca": "Vaseline",
-      "imagen": null,
+      "imagen": "img/importados/VASE-04.avif",
       "agotado": true
     },
     {
@@ -23083,7 +23083,7 @@
       "categoria": "Línea Make Up",
       "subcategoria": "Ojos y cejas",
       "marca": "Ruby Rose",
-      "imagen": null,
+      "imagen": "img/makeup/16862.png",
       "agotado": false,
       "nuevo": true
     },
@@ -23203,7 +23203,7 @@
       "categoria": "Cuidado Personal",
       "subcategoria": "Depilación y afeitado",
       "marca": "Gillette",
-      "imagen": null,
+      "imagen": "img/personal/GEL635.webp",
       "agotado": false,
       "nuevo": true
     },
@@ -23623,7 +23623,7 @@
       "categoria": "Importados",
       "subcategoria": "Corporal e higiene",
       "marca": "Barbie",
-      "imagen": null,
+      "imagen": "img/importados/80675.avif",
       "agotado": false,
       "nuevo": true
     },
