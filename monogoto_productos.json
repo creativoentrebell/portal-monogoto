@@ -42,7 +42,7 @@
       "categoria": "Línea Capilar",
       "subcategoria": "Acondicionadores",
       "imagen": "img/capilar/OLE8.jpg",
-      "agotado": false,
+      "agotado": true,
       "marca": "Olé",
       "blackGoto": "2x1"
     },
@@ -110,7 +110,7 @@
       "categoria": "Línea Capilar",
       "subcategoria": "Aceites y serums capilares",
       "imagen": "img/capilar/PF016451.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Alfaparf"
     },
     {
@@ -165,7 +165,7 @@
       "categoria": "Línea Capilar",
       "subcategoria": "Shampoos",
       "imagen": "img/capilar/PF028059.jpg",
-      "agotado": false,
+      "agotado": true,
       "marca": "Alfaparf"
     },
     {
@@ -198,7 +198,7 @@
       "categoria": "Línea Capilar",
       "subcategoria": "Shampoos",
       "imagen": "img/capilar/PF028226.jpg",
-      "agotado": false,
+      "agotado": true,
       "marca": "Alfaparf"
     },
     {
@@ -343,7 +343,7 @@
       "categoria": "Línea Capilar",
       "subcategoria": "Cremas para peinar y estilizado",
       "imagen": "img/capilar/38.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Milagros"
     },
     {
@@ -633,7 +633,7 @@
       "categoria": "Línea Capilar",
       "subcategoria": "Shampoos",
       "imagen": "img/capilar/1514.jpg",
-      "agotado": false,
+      "agotado": true,
       "marca": "Otras"
     },
     {
@@ -947,7 +947,7 @@
       "categoria": "Línea Capilar",
       "subcategoria": "Shampoos",
       "imagen": "img/capilar/MILAGROS10.jpg",
-      "agotado": false,
+      "agotado": true,
       "marca": "Milagros"
     },
     {
@@ -969,7 +969,7 @@
       "categoria": "Línea Capilar",
       "subcategoria": "Mascarillas y tratamientos",
       "imagen": "img/capilar/26-4.jpg",
-      "agotado": false,
+      "agotado": true,
       "marca": "Milagros"
     },
     {
@@ -1053,7 +1053,7 @@
       "categoria": "Línea Capilar",
       "subcategoria": "Perfumes capilares",
       "imagen": "img/capilar/9.jpg",
-      "agotado": false,
+      "agotado": true,
       "marca": "La Poción",
       "nuevo": true
     },
@@ -1211,7 +1211,7 @@
       "categoria": "Línea Capilar",
       "subcategoria": "Cremas para peinar y estilizado",
       "imagen": "img/capilar/10062.jpg",
-      "agotado": false,
+      "agotado": true,
       "marca": "Ponto"
     },
     {
@@ -1366,7 +1366,7 @@
       "categoria": "Línea Capilar",
       "subcategoria": "Cremas para peinar y estilizado",
       "imagen": "img/capilar/RITUAL7.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Ritual Botánico",
       "nuevo": true
     },
@@ -1768,7 +1768,7 @@
       "categoria": "Línea Capilar",
       "subcategoria": "Mascarillas y tratamientos",
       "imagen": "img/capilar/10619.jpg",
-      "agotado": false,
+      "agotado": true,
       "marca": "Skala",
       "colores": [
         "img/capilar/10619(1).jpg",
@@ -7153,7 +7153,7 @@
       "categoria": "Skincare",
       "subcategoria": "Limpiadores",
       "imagen": "img/skincare/DR-ALTHEA24.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Dr. Althea",
       "descripcion": "Limpiador líquido exfoliante de textura acuosa que retira el exceso de grasa, ayuda a destapar los poros y a prevenir los puntos negros, con acabado fresco y no pegajoso. Se puede usar en zona T, mejillas y mentón. Para todo tipo de piel, especialmente grasa o con poros dilatados. Ingredientes claves: Hamamelis, corteza de sauce, raíz de escutelaria, pantenol, glicirricinato dipotásico.",
       "etiquetas": [
@@ -7313,7 +7313,7 @@
       "categoria": "Skincare",
       "subcategoria": "Serums y ampollas",
       "imagen": "img/skincare/LILYEVE-01.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Lilyeve"
     },
     {
@@ -7736,7 +7736,7 @@
       "categoria": "Skincare",
       "subcategoria": "Serums y ampollas",
       "imagen": "img/skincare/MEDICUBE41.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Medicube",
       "descripcion": "Ampolla iluminadora de uso mañana y noche que ayuda a atenuar manchas y pigmentación para un tono más uniforme. Textura ligera, no pegajosa y de rápida absorción. La vitamina C puede causar un leve hormigueo; en ese caso, empezar usándola día de por medio. Ingredientes claves: Vitamina C pura (25%), derivado de vitamina C (2%), vitamina B5 (2%), ácido ferúlico, vitamina E, adenosina.",
       "etiquetas": [
@@ -7903,7 +7903,7 @@
       "categoria": "Skincare",
       "subcategoria": "Serums y ampollas",
       "imagen": "img/skincare/DR-ALTHEA26.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Dr. Althea",
       "descripcion": "Sérum ligero vegano de color azul natural que aporta hidratación profunda y duradera, apoya la barrera, calma la irritación y deja un acabado jugoso. Se absorbe rápido sin dejar sensación pegajosa. Para todo tipo de piel, incluso sensible o deshidratada. Ingredientes claves: Agua de bambú (70%), ácido hialurónico, pantenol, guaiazuleno, niacinamida, centella asiática, PDRN vegano.",
       "etiquetas": [
@@ -7944,7 +7944,7 @@
       "categoria": "Skincare",
       "subcategoria": "Serums y ampollas",
       "imagen": "img/skincare/MEDICUBE67.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Medicube",
       "descripcion": "Es un suero avanzado y altamente concentrado diseñado para refinar los poros y mejorar la textura general de la piel. Esta fórmula ayuda a minimizar la apariencia de los poros dilatados, controlar el exceso de sebo y revitalizar la piel cansada y estresada para una tez más suave y clara. Ingredientes claves: Extracto de flor, berenjena, ácido cítrico, colágeno, centella asiática, ceramida.",
       "etiquetas": [
@@ -8214,7 +8214,7 @@
       "categoria": "Skincare",
       "subcategoria": "Tónicos y esencias",
       "imagen": "img/skincare/MIXSOON28.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Mixsoon",
       "descripcion": "Pads de algodón empapados en esencia de frijoles que hidratan y nutren la piel seca o cansada, la calman y ayudan a mejorar la textura y la elasticidad. Se usan como tónico, como mascarilla rápida o para retirar maquillaje ligero. Ingredientes claves: Siete extractos de frijoles y legumbres (soya, lenteja, frijol, arveja, maní, algarrobo), niacinamida, ácido hialurónico, adenosina.",
       "etiquetas": [
@@ -8256,7 +8256,7 @@
       "categoria": "Skincare",
       "subcategoria": "Serums y ampollas",
       "imagen": "img/skincare/MEDICUBE5.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Medicube",
       "descripcion": "Dispositivo facial para uso en casa que combina electroporación, microcorriente, EMS, luz LED y vibración sónica. Tiene cuatro modos: Air Shot para limpiar y afinar poros sobre piel seca, Booster para potenciar la absorción del sérum, MC para dar volumen con la crema y Derma Shot para mejorar la elasticidad. Apto para todo tipo de piel."
     },
@@ -8371,7 +8371,7 @@
       "categoria": "Skincare",
       "subcategoria": "Serums y ampollas",
       "imagen": "img/skincare/ANUA26.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Anua",
       "descripcion": "Sérum ligero de rápida absorción que hidrata, fortalece la barrera cutánea y calma la piel, sin dejar sensación pegajosa. Para uso diario en piel seca, sensible, normal o mixta. Ingredientes claves: Savia de abedul japonés (70%), 10 tipos de ácido hialurónico, alantoína, betaína, extracto de pepino.",
       "etiquetas": [
@@ -8692,7 +8692,7 @@
       "categoria": "Skincare",
       "subcategoria": "Protección solar",
       "imagen": "img/skincare/TOCOBO36.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Tocobo",
       "descripcion": "Protector solar en sérum SPF50+ PA++++ de textura ligera y húmeda que se absorbe rápido y deja un acabado suave sin residuo pegajoso. Además de proteger, calma y refresca la piel irritada o acalorada. No comedogénico, vegano, apto para piel sensible o con tendencia al acné. Ingredientes claves: Complejo de centella fermentada, 10 tipos de ácido hialurónico, aloe vera, niacinamida.",
       "etiquetas": [
@@ -8988,7 +8988,7 @@
       "categoria": "Skincare",
       "subcategoria": "Cremas e hidratantes",
       "imagen": "img/skincare/ANUA33.webp",
-      "agotado": true,
+      "agotado": false,
       "marca": "Anua",
       "descripcion": "Crema para cuello y mandíbula con rodillo gua sha integrado en forma de W. Se aplica con masaje ascendente durante unos minutos para reafirmar, definir el contorno y suavizar las líneas del cuello, con una sensación refrescante. Ingredientes claves: Retinol, colágeno hidrolizado, péptidos, niacinamida, adenosina, escualano.",
       "etiquetas": [
@@ -9235,7 +9235,7 @@
       "categoria": "Skincare",
       "subcategoria": "Cremas e hidratantes",
       "imagen": "img/skincare/NINE04.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Nineless",
       "descripcion": "Crema para el contorno de ojos, enriquecida con ingredientes iluminadores y revitalizantes como la adenosina y la niacinamida. La urea proporciona una hidratación constante. Ofrece un doble efecto: antiarrugas y lifting instantáneo para combatir los signos del envejecimiento. Ingredientes claves: Ácido cítrico, extracto de onagra, ácido hialurónico, ceramidas, ácido esteárico.",
       "etiquetas": [
@@ -9276,7 +9276,7 @@
       "categoria": "Skincare",
       "subcategoria": "Cremas e hidratantes",
       "imagen": "img/skincare/MEDICUBE6.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Medicube",
       "descripcion": "Crema calmante para piel sensible, estresada o irritada que ayuda a reducir el enrojecimiento, hidrata hasta por 48 horas y apoya la barrera cutánea. Sin fragancia ni colorantes. Ingredientes claves: Complejo de 12 activos de centella, exosomas de cica, ceramida NP, ectoína, pantenol, extracto de regaliz.",
       "etiquetas": [
@@ -9750,7 +9750,7 @@
       "categoria": "Skincare",
       "subcategoria": "Limpiadores",
       "imagen": "img/skincare/ANUA3.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Anua",
       "descripcion": "Espuma limpiadora de textura rica que elimina impurezas y exceso de grasa, exfolia suavemente la zona de la nariz y las mejillas, y calma la piel estresada dejándola hidratada. No comedogénica y de baja irritación. Ingredientes claves: Agua y polvo de hoja de corazón, quercetina, ácido hialurónico, betaína salicilato, glicerina.",
       "etiquetas": [
@@ -9912,7 +9912,7 @@
       "categoria": "Skincare",
       "subcategoria": "Cremas e hidratantes",
       "imagen": "img/skincare/MEDICUBE52.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Medicube",
       "descripcion": "Crema hidratante en cápsulas azules de ácido hialurónico y gel transparente que se mezclan al gusto: más gel para una textura ligera, más cápsulas para hidratación más rica. Hidrata de forma prolongada, apoya la barrera, calma el enrojecimiento y deja la piel jugosa con efecto refrescante. No comedogénica. Ingredientes claves: Ácido hialurónico de bajo peso molecular, ceramidas, pantenol, betaína, alantoína.",
       "etiquetas": [
@@ -9944,7 +9944,7 @@
       "categoria": "Skincare",
       "subcategoria": "Serums y ampollas",
       "imagen": "img/skincare/MEDICUBE49.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Medicube",
       "descripcion": "Sérum bifásico (capa de aceite y capa hidratante; agitar antes de usar) que mejora la hidratación y la elasticidad para una piel más rellena, suave y luminosa, y ayuda a unificar el tono. Textura ligera de rápida absorción. Ideal para piel seca o deshidratada. Ingredientes claves: Ácido hialurónico, PDRN de salmón, péptidos.",
       "etiquetas": [
@@ -10187,7 +10187,7 @@
       "categoria": "Skincare",
       "subcategoria": "Tónicos y esencias",
       "imagen": "img/skincare/MEDICUBE62.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Medicube",
       "descripcion": "Sérum en bruma 2 en 1 con textura bifásica de aceite y gelatina que ayuda a proteger la piel de la resequedad y a refrescar la piel apagada; trabaja manchas y tono desigual. Rociado de cerca se aplica como sérum y a 10-20 cm como bruma ligera. Agitar antes de usar. Ingredientes claves: Ácido kójico, cúrcuma, vitamina C, pantenol, niacinamida.",
       "etiquetas": [
@@ -10227,7 +10227,7 @@
       "categoria": "Skincare",
       "subcategoria": "Mascarillas",
       "imagen": "img/skincare/MEDICUBE39.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Medicube",
       "descripcion": "Esta mascarilla nocturna premium combina ingredientes de alto rendimiento, para transformar tu piel mientras duermes. La cúrcuma y el ácido kójico ayudan a reducir manchas y unificar el tono, aporta hidratación profunda, dejando la piel suave, luminosa y renovada. Ingredientes claves: Cúrcuma, ácido kójico, retinol, colágeno, niacinamida, Vitamina C, aceite de soja.",
       "etiquetas": [
@@ -10351,7 +10351,7 @@
       "categoria": "Skincare",
       "subcategoria": "Cremas e hidratantes",
       "imagen": "img/skincare/MEDICUBE77.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Medicube",
       "descripcion": "Es una crema facial de tratamiento diseñada para mejorar el tono desigual, reducir la apariencia de manchas oscuras y revitalizar la piel apagada, con una combinación de ácido kójico, extracto de cúrcuma y antioxidantes estabilizados. Ingredientes claves: Cúrcuma, ácido kójico, raíz japónica, aceite de ricino, extracto de fresa, ácido ascórbico, ceramida.",
       "etiquetas": [
@@ -10394,7 +10394,7 @@
       "categoria": "Skincare",
       "subcategoria": "Serums y ampollas",
       "imagen": "img/skincare/SKIN1004-17.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "SKIN1004",
       "descripcion": "Kit de edición limitada con cuatro ampollas en tamaño mini para probar la línea: Centella Ampoule (hidrata y calma la piel sensible), Tone Brightening Capsule Ampoule (unifica el tono con 4% de niacinamida y 2% de ácido tranexámico), Tea-Trica Relief Ampoule (calma la piel con imperfecciones y controla la grasa) y Poremizing Fresh Ampoule (cuidado de poros con péptidos). Para piel normal, mixta o grasa."
     },
@@ -10601,7 +10601,7 @@
       "categoria": "Skincare",
       "subcategoria": "Cremas e hidratantes",
       "imagen": "img/skincare/SKIN1004-62.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "SKIN1004",
       "descripcion": "Crema hidratante ligera que calma la piel y aporta hidratación hasta por 100 horas. Para piel normal, seca o mixta. Ingredientes claves: Extracto de centella asiática, 5 tipos de ácido hialurónico, colágeno hidrolizado.",
       "etiquetas": [
@@ -10639,7 +10639,7 @@
       "categoria": "Skincare",
       "subcategoria": "Cremas e hidratantes",
       "imagen": "img/skincare/skin1004-66.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "SKIN1004",
       "etiquetas": [
         "Granitos",
@@ -10984,7 +10984,7 @@
       "categoria": "Skincare",
       "subcategoria": "Limpiadores",
       "imagen": "img/skincare/SKIN1004-2.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "SKIN1004",
       "descripcion": "Espuma limpiadora profunda para piel con tendencia al acné que destapa los poros y exfolia suavemente las células muertas, con efecto calmante. Fórmula cremosa con un toque de aroma a árbol de té que forma una espuma densa y suave. Para piel normal, mixta o grasa. Ingredientes claves: Centella asiática, agua de hoja de árbol de té, ácido salicílico (BHA), extracto de hoja de pino.",
       "etiquetas": [
@@ -11066,7 +11066,7 @@
       "categoria": "Skincare",
       "subcategoria": "Tónicos y esencias",
       "imagen": "img/skincare/SKIN1004-13.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "SKIN1004",
       "descripcion": "Tónico para pieles grasas o propensas al acné, que buscan una piel purificada y equilibrada. Purifica y limpia, calma y reduce la inflamación. Ingredientes claves: Extracto de flor de Lavanda, agua hoja de té, ácido cítrico.",
       "etiquetas": [
@@ -11104,7 +11104,7 @@
       "categoria": "Skincare",
       "subcategoria": "Protección solar",
       "imagen": "img/skincare/SKIN1004-36.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "SKIN1004",
       "descripcion": "Madagascar Centella tea-trica soothing sun milk (leche solar calmante té y centella). Ingredientes claves: Extracto de centella, hojas de pino, calamina.",
       "etiquetas": [
@@ -11180,7 +11180,7 @@
       "categoria": "Skincare",
       "subcategoria": "Cremas e hidratantes",
       "imagen": "img/skincare/SKIN1004-82.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "SKIN1004",
       "descripcion": "Gel crema que apoya el equilibrio de la piel y la calma, ayuda con el calor y el enrojecimiento visibles, las marcas posteriores a la irritación y el tono desigual, y sella la hidratación sin dejar brillo. Para piel sensible, normal o mixta. Ingredientes claves: Centella TECA, PDRN vegetal, niacinamida, adenosina, picnogenol.",
       "etiquetas": [
@@ -11354,7 +11354,7 @@
       "categoria": "Skincare",
       "subcategoria": "Cremas e hidratantes",
       "imagen": "img/skincare/CENTELLIAN24-06.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Centellian 24",
       "descripcion": "Crema antiedad ligera para rostro y cuello, de base acuosa y sensación fresca no pegajosa, ideal para clima cálido y húmedo. Hidrata, calma la irritación, apoya la barrera y ayuda a mejorar la elasticidad, las líneas finas y la opacidad. Para todo tipo de piel, especialmente grasa o mixta y sensible. Ingredientes claves: Madecasósido, asiaticósido, centella asiática, niacinamida, pantenol, ácido hialurónico, ceramida NP, adenosina.",
       "etiquetas": [
@@ -11520,7 +11520,7 @@
       "categoria": "Skincare",
       "subcategoria": "Serums y ampollas",
       "imagen": "img/skincare/MEDICUBE19.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Medicube",
       "descripcion": "Sérum potenciador con alto contenido de glutatión que ilumina la piel, ayuda a atenuar manchas y pigmentación y suaviza la apariencia de líneas de expresión. Diseñado para usarse con los dispositivos de la marca, aunque es apto para uso diario. Ingredientes claves: Glutatión, niacinamida, adenosina, lisado de fermento de bífida, colágeno.",
       "etiquetas": [
@@ -11557,7 +11557,7 @@
       "categoria": "Skincare",
       "subcategoria": "Cremas e hidratantes",
       "imagen": "img/skincare/CENTELLIAN24-02.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Centellian 24",
       "descripcion": "Ampolla con gotero de la línea Mela Capture que trabaja varias preocupaciones a la vez: manchas oscuras, apariencia de arrugas y elasticidad, además de iluminar la piel. Se masajea sobre todo el rostro. Ingredientes claves: Centella asiática y TECA, niacinamida (50.000 ppm), complejo GLUTA-C (vitamina C, glutatión y ácido hialurónico), ácido tranexámico, alfa-arbutina, madecasósido.",
       "etiquetas": [
@@ -12049,7 +12049,7 @@
       "categoria": "Skincare",
       "subcategoria": "Cremas e hidratantes",
       "imagen": "img/skincare/MEDICUBE87.jpg",
-      "agotado": false,
+      "agotado": true,
       "marca": "Medicube",
       "descripcion": "Loción bifásica de tratamiento localizado para la noche: con un copito se toma el polvo rosado del fondo (sin agitar) y se aplica sobre el granito. Ayuda a absorber el exceso de grasa y a calmar las imperfecciones que están saliendo. Se enjuaga en la mañana. No comedogénica. Ingredientes claves: Calamina, centella asiática, ácido salicílico, aceite de árbol de té, óxido de zinc.",
       "etiquetas": [
@@ -12170,7 +12170,7 @@
       "categoria": "Skincare",
       "subcategoria": "Serums y ampollas",
       "imagen": "img/skincare/MEDICUBE80.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Medicube",
       "descripcion": "Enriquecido con un 99 % de PDRN y un rosa en gel se funde en la piel para una reparación profunda: piel firme y elástica sin sensación pegajosa. Clínicamente probado para resultados visibles. Ingredientes claves: Extracto de PDRN, colágeno, Niacinamida, ácido hialurónico, ceramidas.",
       "etiquetas": [
@@ -12285,7 +12285,7 @@
       "categoria": "Skincare",
       "subcategoria": "Serums y ampollas",
       "imagen": "img/skincare/MEDICUBE63.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Medicube",
       "descripcion": "Sérum en microburbujas que estallan al contacto con la piel y se absorben en segundos sin dejarla pegajosa. Hidrata, apoya la barrera y deja la piel más rellena, suave y luminosa. Fórmula bifásica; agitar antes de usar. Ingredientes claves: PDRN, niacinamida, colágeno, ácido hialurónico, ceramida, pantenol, vitamina E.",
       "etiquetas": [
@@ -12365,7 +12365,7 @@
       "categoria": "Skincare",
       "subcategoria": "Mascarillas",
       "imagen": "img/skincare/MEDICUBE16.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Medicube",
       "descripcion": "Mascarilla de gel tipo gelatina que pasa de rosada a transparente a medida que la piel la absorbe. Ayuda con la elasticidad, la hidratación y la luminosidad, y calma la irritación. Se puede usar de noche o de día. Ingredientes claves: PDRN de salmón, colágeno hidrolizado, niacinamida, péptidos, adenosina, pantenol.",
       "masVendido": true,
@@ -12397,7 +12397,7 @@
       "categoria": "Skincare",
       "subcategoria": "Tónicos y esencias",
       "imagen": "img/skincare/MEDICUBE61.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Medicube",
       "descripcion": "Sérum en bruma 2 en 1 con textura bifásica de aceite y gelatina que hidrata y aporta un brillo jugoso sin sensación pegajosa. Rociado de cerca se aplica como sérum y a 10-20 cm como bruma ligera. Ingredientes claves: Agua de colágeno (80,9%), PDRN, glutatión, ácido hialurónico, niacinamida, ceramida NP.",
       "etiquetas": [
@@ -12479,7 +12479,7 @@
       "categoria": "Skincare",
       "subcategoria": "Cremas e hidratantes",
       "imagen": "img/skincare/MEDICUBE25.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Medicube",
       "descripcion": "Crema de textura acuosa que se absorbe fácilmente y aporta hidratación duradera con acabado jugoso; ayuda a suavizar la apariencia de la piel y a unificar el tono. Funciona bien debajo del protector solar y el maquillaje. Para piel normal, mixta o seca. Ingredientes claves: PDRN de salmón, complejo de ácido hialurónico, niacinamida, ceramidas, péptidos, pantenol.",
       "etiquetas": [
@@ -12671,7 +12671,7 @@
       "categoria": "Skincare",
       "subcategoria": "Serums y ampollas",
       "imagen": "img/skincare/DR-MELAXIN01.jpg",
-      "agotado": false,
+      "agotado": true,
       "marca": "Dr. Melaxin",
       "descripcion": "Spray exfoliante que retira células muertas y suaviza la piel áspera para un aspecto más uniforme. Se rocía sobre la piel seca, se masajea suavemente y se enjuaga; usar de noche, empezando 1 a 2 veces por semana, y protector solar al día siguiente. Ingredientes claves: AHA, PHA, ácido kójico, cúrcuma, retinol, niacinamida.",
       "etiquetas": [
@@ -13429,7 +13429,7 @@
       "categoria": "Skincare",
       "subcategoria": "Cremas e hidratantes",
       "imagen": "img/skincare/DR-ALTHEA20.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Dr. Althea",
       "descripcion": "Sérum para el contorno de ojos con aplicador rodillo tipo gua sha que ayuda a reducir la apariencia de líneas finas, ojeras, hinchazón y flacidez, con efecto tensor temporal, mientras hidrata y calma. Evitar el contacto directo con los ojos. Ingredientes claves: Retinol (1.000 ppm), bakuchiol, ácido hialurónico, centella asiática, péptidos, ceramida NP, pantenol.",
       "etiquetas": [
@@ -14178,7 +14178,7 @@
       "categoria": "Skincare",
       "subcategoria": "Cremas e hidratantes",
       "imagen": "img/skincare/MEDICUBE20.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Medicube",
       "descripcion": "Crema hidratante y reafirmante de textura rica y nutritiva que ayuda con las arrugas y mejora la elasticidad. Especialmente indicada para piel seca o deshidratada, aunque se puede usar en todo tipo de piel. Ingredientes claves: Colágeno, ácido hialurónico, elastina francesa, niacinamida, manteca de karité, adenosina, escualano.",
       "etiquetas": [
@@ -14547,7 +14547,7 @@
       "categoria": "Skincare",
       "subcategoria": "Protección solar",
       "imagen": "img/skincare/INNIS-08.webp",
-      "agotado": false,
+      "agotado": true,
       "marca": "Innisfree",
       "descripcion": "Protector solar SPF50+ PA++++ con color y efecto tone-up que ilumina, cuida las manchas y deja un acabado jugoso sin residuo blanco; sirve como base de maquillaje. Aplicar 15 minutos antes de la exposición al sol y reaplicar cada 2 horas. Para todo tipo de piel. Ingredientes claves: Derivado de vitamina C.",
       "etiquetas": [
@@ -16121,7 +16121,7 @@
       "precio": 70000,
       "categoria": "Importados",
       "subcategoria": "Corporal e higiene",
-      "imagen": "img/importados/DOVE-09.webp",
+      "imagen": "img/importados/DOVE-09.jpg",
       "agotado": true,
       "marca": "Dove"
     },
@@ -16196,9 +16196,9 @@
       "nombre": "Pdrn Collagen Gua Sha Neck Wrinkle Cream 90G",
       "referencia": "MEDICUBE100",
       "precio": 165000,
-      "categoria": "Importados",
-      "subcategoria": "Corporal e higiene",
-      "imagen": "img/importados/MEDICUBE100.webp",
+      "categoria": "Skincare",
+      "subcategoria": "Cremas e hidratantes",
+      "imagen": "img/skincare/MEDICUBE100.jpg",
       "agotado": false,
       "marca": "Medicube"
     },
@@ -19152,7 +19152,7 @@
       "subcategoria": "Shampoos",
       "marca": "L'Oréal",
       "imagen": "img/capilar/LR-E3886001.jpg",
-      "agotado": false
+      "agotado": true
     },
     {
       "id": "p1268",
@@ -19331,7 +19331,7 @@
       "subcategoria": "Aceites y serums capilares",
       "marca": "Alfaparf",
       "imagen": "img/capilar/PF025387_1.webp",
-      "agotado": false,
+      "agotado": true,
       "colores": [
         "img/capilar/PF025387_2.webp"
       ]
@@ -19466,7 +19466,7 @@
       "subcategoria": "Mascarillas y tratamientos",
       "marca": "Milagros",
       "imagen": "img/capilar/MILAGROS4.webp",
-      "agotado": false
+      "agotado": true
     },
     {
       "id": "p1296",
@@ -19510,7 +19510,7 @@
       "subcategoria": "Mascarillas y tratamientos",
       "marca": "Ritual Botánico",
       "imagen": "img/capilar/RITUAL4.webp",
-      "agotado": false,
+      "agotado": true,
       "nuevo": true
     },
     {
@@ -19533,7 +19533,7 @@
       "subcategoria": "Shampoos",
       "marca": "Ritual Botánico",
       "imagen": "img/capilar/RITUAL14.webp",
-      "agotado": false
+      "agotado": true
     },
     {
       "id": "p1302",
@@ -19616,19 +19616,19 @@
       "subcategoria": "Cremas e hidratantes",
       "marca": "Medicube",
       "descripcion": "Bruma perfumada para cabello y cuerpo con aroma gourmand de vainilla cremosa, coco y pistacho, sobre un fondo de caramelo y sándalo. Refresca, hidrata y suaviza piel y cabello sin dejar residuo pegajoso ni graso. Ingredientes claves: Ácido kójico, niacinamida, 7 tipos de ácido hialurónico.",
-      "imagen": "img/skincare/MEDICUBE106.webp",
+      "imagen": "img/importados/MEDICUBE106.jpg",
       "agotado": false
     },
     {
       "id": "p1308",
       "nombre": "PDRN Pink Collagen Jelly Eye Mask X6",
-      "referencia": "MEDICUBE105",
-      "precio": "pendiente",
+      "referencia": "MEDICUBE150",
+      "precio": 78000,
       "categoria": "Skincare",
       "subcategoria": "Mascarillas",
       "marca": "Medicube",
       "descripcion": "Parches de hidrogel rosados para el contorno de ojos que ayudan a reducir la apariencia de hinchazón, ojeras, resequedad y líneas finas. Se dejan 15 a 20 minutos; refrigerarlos antes da un efecto más refrescante. También se pueden usar en frente, líneas de expresión y cuello. Ingredientes claves: PDRN de salmón, colágeno, NAD, niacinamida, ácido hialurónico.",
-      "imagen": null,
+      "imagen": "img/skincare/MEDICUBE150.jpg",
       "agotado": false,
       "etiquetas": [
         "Antiedad",
@@ -19638,7 +19638,7 @@
     {
       "id": "p1309",
       "nombre": "PDRN Pink Collagen Jelly Eye Mask Individual",
-      "referencia": "MEDICUBE105-1",
+      "referencia": "MEDICUBE151",
       "precio": 12000,
       "categoria": "Skincare",
       "subcategoria": "Mascarillas",
@@ -19730,7 +19730,7 @@
       "marca": "Centellian 24",
       "descripcion": "Contorno de ojos reafirmante que ayuda a levantar y definir la zona, reducir la hinchazón, rellenar las ojeras hundidas y mejorar la elasticidad, mientras trabaja líneas finas y arrugas profundas. Suave para ojos sensibles. Se masajea alrededor de los ojos hasta absorberse. Ingredientes claves: Centella asiática (TECA), PDRN, sistema de tres retinoides (retinol, retinal, palmitato de retinilo), niacinamida, ceramidas, adenosina.",
       "imagen": "img/skincare/CENTELLIAN24-09.jpg",
-      "agotado": false,
+      "agotado": true,
       "etiquetas": [
         "Ojeras y contorno",
         "Antiedad"
@@ -19853,7 +19853,7 @@
       "subcategoria": "Serums y ampollas",
       "marca": "d'Alba",
       "imagen": "img/skincare/D-ALBA13.jpg",
-      "agotado": false,
+      "agotado": true,
       "etiquetas": [
         "Antiedad",
         "Hidratación",
@@ -19998,7 +19998,7 @@
       "marca": "SKIN1004",
       "descripcion": "Un tónico especialmente diseñado para pieles grasas y para minimizar la apariencia de poros dilatados debido a la secreción excesiva de sebo. La sal rosada con ricos minerales ayuda a eliminar las células muertas de la piel y los desechos de los poros mientras revitaliza la piel. Ingredientes claves: extracto de centella, extracto de lavanda, ácido glicólico.",
       "imagen": "img/skincare/SKIN1004-40.webp",
-      "agotado": false,
+      "agotado": true,
       "etiquetas": [
         "Grasa y poros",
         "Exfoliación",
@@ -20041,7 +20041,7 @@
       "marca": "SKIN1004",
       "descripcion": "Ampolla formulada con una alta concentración de extracto de Centella Asiática de Madagascar, reconocida por sus propiedades calmantes y curativas que reparan la piel dañada y disminuyen la irritación. Ingredientes claves: Extracto de centella fermentada, ceramidas, pantenol.",
       "imagen": "img/skincare/SKIN1004-63.webp",
-      "agotado": false,
+      "agotado": true,
       "etiquetas": [
         "Calmante",
         "Hidratación",
@@ -20153,7 +20153,7 @@
       "marca": "SKIN1004",
       "descripcion": "Ampolla hidratante de textura acuosa y rápida absorción, pensada como primer paso de la rutina (paso 0) para preparar la piel. Hidrata y calma. Ingredientes claves: Extracto de centella asiática, 5 tipos de ácido hialurónico, savia de abedul, extracto de hiedra.",
       "imagen": null,
-      "agotado": false,
+      "agotado": true,
       "etiquetas": [
         "Hidratación",
         "Calmante"
@@ -20230,7 +20230,7 @@
       "marca": "SKIN1004",
       "descripcion": "Crema equilibrante del tono que hidrata y ayuda a mejorar la apariencia del tono desigual para un cutis más luminoso, con exfoliación suave. Textura de ligera a media que se absorbe rápido y deja un acabado suave, no pegajoso. Para piel seca, normal o mixta. Ingredientes claves: Centella asiática, niacinamida, ácido tranexámico, madecasósido, pantenol, bisabolol.",
       "imagen": "img/skincare/SKIN1004-42.webp",
-      "agotado": false,
+      "agotado": true,
       "etiquetas": [
         "Manchas",
         "Luminosidad",
@@ -20312,7 +20312,7 @@
       "marca": "Tocobo",
       "descripcion": "Sérum de textura ligera y acuosa que calma rápidamente la piel irritada, sensible o enrojecida por el calor, con efecto refrescante, y la hidrata. Apto para todo tipo de piel, incluso con tendencia al acné. Ingredientes claves: Centella asiática fermentada, extracto de árbol de té, ácido hialurónico de varios pesos moleculares.",
       "imagen": "img/skincare/TOCOBO47.webp",
-      "agotado": false,
+      "agotado": true,
       "etiquetas": [
         "Calmante",
         "Piel sensible",
@@ -20353,7 +20353,7 @@
       "marca": "Tocobo",
       "descripcion": "Gel crema ligero de rápida absorción que calma y refresca la piel sensible o irritada, la hidrata y ayuda a fortalecer la barrera cutánea, sin sensación pegajosa. Ingredientes claves: Centella asiática y complejo de cica fermentada, ácido hialurónico, árbol de té, niacinamida, pantenol, ceramida NP.",
       "imagen": "img/skincare/TOCOBO46.webp",
-      "agotado": false,
+      "agotado": true,
       "etiquetas": [
         "Calmante",
         "Piel sensible",
@@ -20426,7 +20426,7 @@
       "marca": "Tocobo",
       "descripcion": "Protector solar en barra SPF50+ PA++++ resistente al agua, al sudor y a la humedad, ideal para actividades al aire libre. Su fórmula en polvo absorbe sudor y grasa con un acabado mate, ligero y no pegajoso. Vegano y apto para todo tipo de piel. Ingredientes claves: Vitamina E, centella asiática, óxido de zinc.",
       "imagen": "img/skincare/TOCOBO67.png",
-      "agotado": false,
+      "agotado": true,
       "etiquetas": [
         "Protección solar"
       ],
@@ -20581,7 +20581,7 @@
       "marca": "Anua",
       "descripcion": "Parches antiacné ultrafinos que ocultan y curan las imperfecciones, una vez aplicado, el parche protege las heridas de las bacterias mientras absorbe el exceso de sebo. También contiene Ceramida NP y extracto de centella para minimizar la irritación y ayudar a mantener la función de barrera de la piel. Contiene 75 parches. Ingredientes claves: Extracto de hoja de aloe, extracto de centella asiática, ceramida.",
       "imagen": "img/skincare/ANUA9.webp",
-      "agotado": false,
+      "agotado": true,
       "etiquetas": [
         "Granitos"
       ],
@@ -21119,7 +21119,7 @@
       "subcategoria": "Perfumes capilares",
       "marca": "Milagros",
       "imagen": "img/capilar/26-3.jpg",
-      "agotado": false
+      "agotado": true
     },
     {
       "id": "p1373",
@@ -21130,7 +21130,7 @@
       "subcategoria": "Perfumes capilares",
       "marca": "Milagros",
       "imagen": "img/capilar/25-1.webp",
-      "agotado": false
+      "agotado": true
     },
     {
       "id": "p1374",
@@ -21152,7 +21152,7 @@
       "subcategoria": "Cremas para peinar y estilizado",
       "marca": "Alfaparf",
       "imagen": "img/capilar/PF023359.webp",
-      "agotado": false
+      "agotado": true
     },
     {
       "id": "p1376",
@@ -21872,7 +21872,7 @@
       "subcategoria": "Shampoos",
       "marca": "Milagros",
       "imagen": "img/capilar/MILAGROS20.webp",
-      "agotado": false
+      "agotado": true
     },
     {
       "id": "p1440",
@@ -24037,6 +24037,1194 @@
       "subcategoria": "Cremas e hidratantes",
       "marca": "Medicube",
       "imagen": "img/skincare/MEDICUBE148.avif",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1608",
+      "nombre": "K18 Kit Mascarilla y Shampoo",
+      "referencia": "K18-02",
+      "precio": 230000,
+      "categoria": "Línea Capilar",
+      "subcategoria": "Mascarillas y tratamientos",
+      "marca": "K18",
+      "imagen": "img/capilar/K18-02.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1609",
+      "nombre": "K18 Kit Shampoo Duo + Charm",
+      "referencia": "K18",
+      "precio": 160000,
+      "categoria": "Línea Capilar",
+      "subcategoria": "Shampoos",
+      "marca": "K18",
+      "imagen": null,
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1610",
+      "nombre": "K18 Kit Leave In + Shampoo",
+      "referencia": "K18-01",
+      "precio": 390000,
+      "categoria": "Línea Capilar",
+      "subcategoria": "Mascarillas y tratamientos",
+      "marca": "K18",
+      "imagen": "img/capilar/K18-01.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1611",
+      "nombre": "Splash Cream Coco Yes Now 250ML",
+      "referencia": "PTSPLASHCREAM",
+      "precio": 14900,
+      "categoria": "Cuidado Personal",
+      "subcategoria": "Higiene y otros",
+      "marca": "Yes Now",
+      "imagen": "img/personal/PTSPLASHCREAM.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1612",
+      "nombre": "Mantequilla Corporal Cream Coco Yes Now 220",
+      "referencia": "PTMANTECREAM",
+      "precio": 14900,
+      "categoria": "Cuidado Personal",
+      "subcategoria": "Cremas corporales",
+      "marca": "Yes Now",
+      "imagen": "img/personal/PTMANTECREAM.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1613",
+      "nombre": "Mantequilla Corporal Cream Agua Essence",
+      "referencia": "PTMANTEAGUA",
+      "precio": 14900,
+      "categoria": "Cuidado Personal",
+      "subcategoria": "Cremas corporales",
+      "marca": "Yes Now",
+      "imagen": "img/personal/PTMANTEAGUA.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1614",
+      "nombre": "Splash Agua Essence Yes Now 220ML",
+      "referencia": "PTAGUAYES",
+      "precio": 14900,
+      "categoria": "Cuidado Personal",
+      "subcategoria": "Higiene y otros",
+      "marca": "Yes Now",
+      "imagen": "img/personal/PTAGUAYES.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1615",
+      "nombre": "Splash Rose Dream Yes Now 250ML",
+      "referencia": "PTSPLASROSE",
+      "precio": 14900,
+      "categoria": "Cuidado Personal",
+      "subcategoria": "Higiene y otros",
+      "marca": "Yes Now",
+      "imagen": "img/personal/PTSPLASROSE.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1616",
+      "nombre": "Mantequilla Corporal Rose Dream Yes Now",
+      "referencia": "PTMANTEROSE",
+      "precio": 14900,
+      "categoria": "Cuidado Personal",
+      "subcategoria": "Cremas corporales",
+      "marca": "Yes Now",
+      "imagen": "img/personal/PTMANTEROSE.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1617",
+      "nombre": "Mantequilla Corporal Honey Bloom Yes Now",
+      "referencia": "PTMANTEHONEY",
+      "precio": 14900,
+      "categoria": "Cuidado Personal",
+      "subcategoria": "Cremas corporales",
+      "marca": "Yes Now",
+      "imagen": "img/personal/PTMANTEHONEY.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1618",
+      "nombre": "Splash Honey Bloom Yes Now",
+      "referencia": "PTSPLASHONEY",
+      "precio": 14900,
+      "categoria": "Cuidado Personal",
+      "subcategoria": "Higiene y otros",
+      "marca": "Yes Now",
+      "imagen": "img/personal/PTSPLASHONEY.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1619",
+      "nombre": "Splash Tropical Mango Yes Now",
+      "referencia": "PTSPLASMANGO",
+      "precio": 14900,
+      "categoria": "Cuidado Personal",
+      "subcategoria": "Higiene y otros",
+      "marca": "Yes Now",
+      "imagen": "img/personal/PTSPLASMANGO.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1620",
+      "nombre": "Mantequilla Corporal Tropical Mango Yes Now",
+      "referencia": "PTMANTETROPICAL",
+      "precio": 14900,
+      "categoria": "Cuidado Personal",
+      "subcategoria": "Cremas corporales",
+      "marca": "Yes Now",
+      "imagen": "img/personal/PTMANTETROPICAL.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1621",
+      "nombre": "Mantequilla Corporal Soft Vainilla",
+      "referencia": "PTMANTEVAINILLA",
+      "precio": 14900,
+      "categoria": "Cuidado Personal",
+      "subcategoria": "Cremas corporales",
+      "marca": "Yes Now",
+      "imagen": "img/personal/PTMANTEVAINILLA.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1622",
+      "nombre": "Splash Soft Vainilla Yes Now",
+      "referencia": "PTSPLASHVAINILLA",
+      "precio": 14900,
+      "categoria": "Cuidado Personal",
+      "subcategoria": "Higiene y otros",
+      "marca": "Yes Now",
+      "imagen": "img/personal/PTSPLASHVAINILLA.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1623",
+      "nombre": "KIKO Gloss Doble Bordeaux #122",
+      "referencia": "KIKO-41",
+      "precio": 105000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-41.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1624",
+      "nombre": "KIKO Gloss Fire Red #115",
+      "referencia": "KIKO-34",
+      "precio": 105000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-34.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1625",
+      "nombre": "KIKO Gloss Doble Satin Grape #123",
+      "referencia": "KIKO-35",
+      "precio": 105000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-35.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1626",
+      "nombre": "KIKO Gloss Pearly Pink #05",
+      "referencia": "KIKO-03",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-03.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1627",
+      "nombre": "KIKO Gloss Brun Rose #21",
+      "referencia": "KIKO-05",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-05.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1628",
+      "nombre": "KIKO Gloss Iridescent Ruby #16",
+      "referencia": "KIKO-01",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-01.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1629",
+      "nombre": "KIKO Gloss Candy Rose #06",
+      "referencia": "KIKO-15",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-15.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1630",
+      "nombre": "KIKO Gloss Natural Beige #02",
+      "referencia": "KIKO-08",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-08.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1631",
+      "nombre": "KIKO Gloss Pearly Shell #31",
+      "referencia": "KIKO-14",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-14.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1632",
+      "nombre": "KIKO Gloss Cream Cashmere #19",
+      "referencia": "KIKO-09",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-09.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1633",
+      "nombre": "KIKO Gloss Sparkling Red Garnet #22",
+      "referencia": "KIKO-16",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-16.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1634",
+      "nombre": "KIKO Gloss Pearly Warm Mauve #35",
+      "referencia": "KIKO-12",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-12.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1635",
+      "nombre": "KIKO Gloss Fire Red #13",
+      "referencia": "KIKO-13",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-13.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1636",
+      "nombre": "KIKO Gloss Pearly Peach Rose #04",
+      "referencia": "KIKO-27",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-27.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1637",
+      "nombre": "KIKO Gloss Natural Rosewood #08",
+      "referencia": "KIKO-25",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-25.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1638",
+      "nombre": "KIKO Gloss Pearly Amaryllis Red #12",
+      "referencia": "KIKO-02",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-02.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1639",
+      "nombre": "KIKO Gloss Pink Magnolia #07",
+      "referencia": "KIKO-04",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-04.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1640",
+      "nombre": "Rare Beauty Violet Faves Mini Cheek Lip Trio",
+      "referencia": "RARE03",
+      "precio": 210000,
+      "categoria": "Importados",
+      "subcategoria": "Maquillaje",
+      "marca": "Rare Beauty",
+      "imagen": "img/importados/RARE03.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1641",
+      "nombre": "Patrick Ta Mini Rubor She's Blushing",
+      "referencia": "PATRICK02",
+      "precio": 149000,
+      "categoria": "Importados",
+      "subcategoria": "Maquillaje",
+      "marca": "Patrick Ta",
+      "imagen": "img/importados/PATRICK02.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1642",
+      "nombre": "Patrick Ta Mini Rubor She Goes to the Gym",
+      "referencia": "PATRICK01",
+      "precio": 149000,
+      "categoria": "Importados",
+      "subcategoria": "Maquillaje",
+      "marca": "Patrick Ta",
+      "imagen": "img/importados/PATRICK01.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1643",
+      "nombre": "KIKO Gloss Chestnut #20",
+      "referencia": "KIKO-06",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-06.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1644",
+      "nombre": "KIKO Gloss Cherry Red #15",
+      "referencia": "KIKO-23",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-23.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1645",
+      "nombre": "KIKO Gloss Golden Sparkle #18",
+      "referencia": "KIKO-21",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-21.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1646",
+      "nombre": "KIKO Gloss Pearly Apricot #03",
+      "referencia": "KIKO-18",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-18.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1647",
+      "nombre": "KIKO Gloss Pearly Natural Rose #32",
+      "referencia": "KIKO-10",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-10.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1648",
+      "nombre": "KIKO Gloss Sparkling Strawberry #10",
+      "referencia": "KIKO-19",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-19.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1649",
+      "nombre": "KIKO Gloss Chestnut #20",
+      "referencia": "KIKO-22",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-22.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1650",
+      "nombre": "KIKO Gloss Pearly Lavender #27",
+      "referencia": "KIKO-11",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-11.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1651",
+      "nombre": "KIKO Gloss Magenta #23",
+      "referencia": "KIKO-20",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-20.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1652",
+      "nombre": "KIKO Gloss Sparkling Hibiscus Pink #26",
+      "referencia": "KIKO-07",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-07.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1653",
+      "nombre": "KIKO Gloss Golden Red #11",
+      "referencia": "KIKO-24",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-24.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1654",
+      "nombre": "KIKO Gloss Soft Coral #09",
+      "referencia": "KIKO-26",
+      "precio": 82000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-26.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1655",
+      "nombre": "KIKO Gloss Doble Satin Ruby Red #106",
+      "referencia": "KIKO-32",
+      "precio": 105000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-32.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1656",
+      "nombre": "KIKO Gloss Doble Cherry Red #107",
+      "referencia": "KIKO-29",
+      "precio": 105000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-29.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1657",
+      "nombre": "KIKO Gloss Doble Satin Currant Red #108",
+      "referencia": "KIKO-33",
+      "precio": 105000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-33.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1658",
+      "nombre": "KIKO Gloss Doble Satin Peach Rose #112",
+      "referencia": "KIKO-38",
+      "precio": 105000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-38.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1659",
+      "nombre": "KIKO Gloss Doble Soft Rose #101",
+      "referencia": "KIKO-31",
+      "precio": 105000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-31.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1660",
+      "nombre": "KIKO Gloss Doble Satin Coral #113",
+      "referencia": "KIKO-30",
+      "precio": 105000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-30.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1661",
+      "nombre": "KIKO Gloss Doble Natural Rose #103",
+      "referencia": "KIKO-40",
+      "precio": 105000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-40.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1662",
+      "nombre": "KIKO Gloss Doble Spicy Rose #110",
+      "referencia": "KIKO-36",
+      "precio": 105000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-36.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1663",
+      "nombre": "KIKO Gloss Doble Sangria #104",
+      "referencia": "KIKO-39",
+      "precio": 105000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-39.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1664",
+      "nombre": "KIKO Gloss Doble Spiced Tea #131",
+      "referencia": "KIKO-37",
+      "precio": 105000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "KIKO Milano",
+      "imagen": "img/importados/KIKO-37.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1665",
+      "nombre": "Rhode Kit Rubor y Lápiz Labios",
+      "referencia": "RHODE02",
+      "precio": 210000,
+      "categoria": "Importados",
+      "subcategoria": "Maquillaje",
+      "marca": "Rhode",
+      "imagen": "img/importados/RHODE02.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1666",
+      "nombre": "Rhode Peptide Lip Tint 10ML (tono por confirmar)",
+      "referencia": "RHODE06",
+      "precio": 129000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "Rhode",
+      "imagen": null,
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1667",
+      "nombre": "Rhode Peptide Lip Tint 10ML (tono por confirmar)",
+      "referencia": "RHODE07",
+      "precio": 129000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "Rhode",
+      "imagen": null,
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1668",
+      "nombre": "Rhode Peptide Lip Tint Jelly Bean 10ML",
+      "referencia": "RHODE05",
+      "precio": 129000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "Rhode",
+      "imagen": "img/importados/RHODE05.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1669",
+      "nombre": "One/Size Duo Setting Spray",
+      "referencia": "ONE01",
+      "precio": 199000,
+      "categoria": "Importados",
+      "subcategoria": "Maquillaje",
+      "marca": "One/Size",
+      "imagen": "img/importados/ONE01.webp",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1670",
+      "nombre": "Saie Kit Dew Blush Mini Trio",
+      "referencia": "SAIE01",
+      "precio": 190000,
+      "categoria": "Importados",
+      "subcategoria": "Maquillaje",
+      "marca": "Saie",
+      "imagen": "img/importados/SAIE01.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1671",
+      "nombre": "Fenty Kit Glossy Posse x Labios",
+      "referencia": "FENTY01",
+      "precio": 290000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "Fenty Beauty",
+      "imagen": "img/importados/FENTY01.avif",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1672",
+      "nombre": "Rare Beauty Bestselling Faves",
+      "referencia": "RARE01",
+      "precio": 190000,
+      "categoria": "Importados",
+      "subcategoria": "Maquillaje",
+      "marca": "Rare Beauty",
+      "imagen": null,
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1673",
+      "nombre": "Glow Recipe Glass Balm Duo Buldak",
+      "referencia": "GLOW01",
+      "precio": 190000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "Glow Recipe",
+      "imagen": "img/importados/GLOW01.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1674",
+      "nombre": "Rare Beauty Kit Hope Faves X4",
+      "referencia": "RARE02",
+      "precio": 273000,
+      "categoria": "Importados",
+      "subcategoria": "Maquillaje",
+      "marca": "Rare Beauty",
+      "imagen": "img/importados/RARE02.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1675",
+      "nombre": "Daise Kit Tinted Lip Balm Trio",
+      "referencia": "DAISE-28",
+      "precio": 109000,
+      "categoria": "Importados",
+      "subcategoria": "Cuidado de labios",
+      "marca": "Daise",
+      "imagen": "img/importados/DAISE-28.avif",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1676",
+      "nombre": "Bath & Body Works Mist Fruit Fusion Plum",
+      "referencia": "BATHMIST12",
+      "precio": 89000,
+      "categoria": "Importados",
+      "subcategoria": "Corporal e higiene",
+      "marca": "Bath & Body Works",
+      "imagen": null,
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1677",
+      "nombre": "Splash Corporales Surtidos 250ML",
+      "referencia": "PINK-4",
+      "precio": 69000,
+      "categoria": "Importados",
+      "subcategoria": "Corporal e higiene",
+      "marca": "Victoria's Secret",
+      "imagen": null,
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1678",
+      "nombre": "Bath & Body Works Fruit Fusion Smooth",
+      "referencia": "BATH-11",
+      "precio": 130000,
+      "categoria": "Importados",
+      "subcategoria": "Corporal e higiene",
+      "marca": "Bath & Body Works",
+      "imagen": null,
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1679",
+      "nombre": "48H Moisturizing Body Lotion Berry Bliss",
+      "referencia": "BATH-05",
+      "precio": 89000,
+      "categoria": "Importados",
+      "subcategoria": "Corporal e higiene",
+      "marca": "Bath & Body Works",
+      "imagen": "img/importados/BATH-05.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1680",
+      "nombre": "Bath & Body Works Body Wash Berry Bliss 473ML",
+      "referencia": "BATH-12",
+      "precio": 89000,
+      "categoria": "Importados",
+      "subcategoria": "Corporal e higiene",
+      "marca": "Bath & Body Works",
+      "imagen": "img/importados/BATH-12.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1681",
+      "nombre": "48H Moisturizing Body Lotion 236ML",
+      "referencia": "BATH-03",
+      "precio": 65000,
+      "categoria": "Importados",
+      "subcategoria": "Corporal e higiene",
+      "marca": "Bath & Body Works",
+      "imagen": null,
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1682",
+      "nombre": "All Day Moisture Body Wash 473ML",
+      "referencia": "BATH-02",
+      "precio": 89000,
+      "categoria": "Importados",
+      "subcategoria": "Corporal e higiene",
+      "marca": "Bath & Body Works",
+      "imagen": null,
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1683",
+      "nombre": "48H Moisturizing Body Lotion Banana",
+      "referencia": "BATH-06",
+      "precio": 89000,
+      "categoria": "Importados",
+      "subcategoria": "Corporal e higiene",
+      "marca": "Bath & Body Works",
+      "imagen": "img/importados/BATH-06.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1684",
+      "nombre": "All Day Moisture Body Wash Tangerine",
+      "referencia": "BATH-04",
+      "precio": 89000,
+      "categoria": "Importados",
+      "subcategoria": "Corporal e higiene",
+      "marca": "Bath & Body Works",
+      "imagen": "img/importados/BATH-04.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1685",
+      "nombre": "48H Moisturizing Body Lotion Tangerine",
+      "referencia": "BATH-07",
+      "precio": 89000,
+      "categoria": "Importados",
+      "subcategoria": "Corporal e higiene",
+      "marca": "Bath & Body Works",
+      "imagen": "img/importados/BATH-07.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1686",
+      "nombre": "Bath & Body Works Mist Fruit Fusion",
+      "referencia": "BATHMIST11",
+      "precio": 89000,
+      "categoria": "Importados",
+      "subcategoria": "Corporal e higiene",
+      "marca": "Bath & Body Works",
+      "imagen": null,
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1687",
+      "nombre": "Bath & Body Works Mist Fruit Fusion Banana",
+      "referencia": "BATHMIST10",
+      "precio": 89000,
+      "categoria": "Importados",
+      "subcategoria": "Corporal e higiene",
+      "marca": "Bath & Body Works",
+      "imagen": "img/importados/BATHMIST10.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1688",
+      "nombre": "Splash Corporal con Shimmer Fashion",
+      "referencia": "VICTORIA-17",
+      "precio": 84000,
+      "categoria": "Importados",
+      "subcategoria": "Corporal e higiene",
+      "marca": "Victoria's Secret",
+      "imagen": null,
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1689",
+      "nombre": "Splash Victoria's Secret Surtido",
+      "referencia": "VICTORIA-01",
+      "precio": 60000,
+      "categoria": "Importados",
+      "subcategoria": "Corporal e higiene",
+      "marca": "Victoria's Secret",
+      "imagen": null,
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1690",
+      "nombre": "Starface Kit Cosmetiquera Amarilla",
+      "referencia": "STARFACE-10",
+      "precio": 139000,
+      "categoria": "Importados",
+      "subcategoria": "Corporal e higiene",
+      "marca": "Starface",
+      "imagen": null,
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1691",
+      "nombre": "Medicube PDRN Pink Peptide Glow Mist 100ML",
+      "referencia": "MEDICUBE142",
+      "precio": 114900,
+      "categoria": "Skincare",
+      "subcategoria": "Tónicos y esencias",
+      "marca": "Medicube",
+      "imagen": "img/skincare/MEDICUBE142.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1692",
+      "nombre": "Medicube Collagen Booster Glow Trial Kit",
+      "referencia": "MEDICUBE139",
+      "precio": 80000,
+      "categoria": "Skincare",
+      "subcategoria": "Cremas e hidratantes",
+      "marca": "Medicube",
+      "imagen": null,
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1693",
+      "nombre": "Medicube Cool y Calm Summer S.O.S Kit",
+      "referencia": "MEDICUBE138",
+      "precio": 115900,
+      "categoria": "Skincare",
+      "subcategoria": "Cremas e hidratantes",
+      "marca": "Medicube",
+      "imagen": null,
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1694",
+      "nombre": "Medicube Kit PDRN Pink Cream Glow",
+      "referencia": "MEDICUBE160",
+      "precio": 215000,
+      "categoria": "Skincare",
+      "subcategoria": "Cremas e hidratantes",
+      "marca": "Medicube",
+      "imagen": null,
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1695",
+      "nombre": "Medicube Merry Night Glow Trio Mask",
+      "referencia": "MEDICUBE161",
+      "precio": 229000,
+      "categoria": "Skincare",
+      "subcategoria": "Mascarillas",
+      "marca": "Medicube",
+      "imagen": "img/skincare/MEDICUBE161.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1696",
+      "nombre": "Medicube Multi Balm PDRN",
+      "referencia": "MEDICUBE94",
+      "precio": 129000,
+      "categoria": "Skincare",
+      "subcategoria": "Cremas e hidratantes",
+      "marca": "Medicube",
+      "imagen": "img/skincare/MEDICUBE94.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1697",
+      "nombre": "Medicube Tónico PDRN Mini",
+      "referencia": "MEDICUBE108",
+      "precio": 29000,
+      "categoria": "Skincare",
+      "subcategoria": "Tónicos y esencias",
+      "marca": "Medicube",
+      "imagen": null,
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1698",
+      "nombre": "Medicube Collagen Glow Sunscreen SPF50",
+      "referencia": "MEDICUBE115",
+      "precio": 99000,
+      "categoria": "Skincare",
+      "subcategoria": "Protección solar",
+      "marca": "Medicube",
+      "imagen": "img/skincare/MEDICUBE115.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1699",
+      "nombre": "Medicube PDRN Silky Sunscreen Stick",
+      "referencia": "MEDICUBE137",
+      "precio": 110000,
+      "categoria": "Skincare",
+      "subcategoria": "Protección solar",
+      "marca": "Medicube",
+      "imagen": "img/skincare/MEDICUBE137.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1700",
+      "nombre": "Medicube Multi Balm NAD",
+      "referencia": "MEDICUBE141",
+      "precio": 129000,
+      "categoria": "Skincare",
+      "subcategoria": "Cremas e hidratantes",
+      "marca": "Medicube",
+      "imagen": "img/skincare/MEDICUBE141.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1701",
+      "nombre": "Medicube Serum NAD Firming",
+      "referencia": "MEDICUBE107",
+      "precio": 160000,
+      "categoria": "Skincare",
+      "subcategoria": "Serums y ampollas",
+      "marca": "Medicube",
+      "imagen": "img/skincare/MEDICUBE107.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1702",
+      "nombre": "Medicube Hypochlorous Acid Body Peel Shot",
+      "referencia": "MEDICUBE144",
+      "precio": 120000,
+      "categoria": "Skincare",
+      "subcategoria": "Serums y ampollas",
+      "marca": "Medicube",
+      "imagen": "img/skincare/MEDICUBE144.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1703",
+      "nombre": "Medicube 70 Pcs Red Succinic Acid Peeling",
+      "referencia": "MEDICUBE129",
+      "precio": 120000,
+      "categoria": "Skincare",
+      "subcategoria": "Tónicos y esencias",
+      "marca": "Medicube",
+      "imagen": "img/skincare/MEDICUBE129.jpg",
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1704",
+      "nombre": "Medicube Body Peel Shot Spray",
+      "referencia": "MEDICUBE146",
+      "precio": 139000,
+      "categoria": "Skincare",
+      "subcategoria": "Serums y ampollas",
+      "marca": "Medicube",
+      "imagen": null,
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1705",
+      "nombre": "Centellian24 PDRN Active Serum Shot 360°",
+      "referencia": "CENTELLIAN24-07",
+      "precio": 107000,
+      "categoria": "Skincare",
+      "subcategoria": "Serums y ampollas",
+      "marca": "Centellian 24",
+      "imagen": null,
+      "agotado": false,
+      "nuevo": true
+    },
+    {
+      "id": "p1706",
+      "nombre": "Anua Dewy Glow PDRN Hyaluronic Mist Capsule",
+      "referencia": "ANUA40",
+      "precio": 89000,
+      "categoria": "Skincare",
+      "subcategoria": "Tónicos y esencias",
+      "marca": "Anua",
+      "imagen": null,
       "agotado": false,
       "nuevo": true
     }
